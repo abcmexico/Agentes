@@ -1,39 +1,55 @@
 # Solución de Problemas con Evidencia | A3 o 8D
-Piloto 0.2 · Ernesto MC Flores
+Ernesto MC Flores · **v0.3.0**
 
-Asistente de proyecto, a demanda. Usa una skill para recomendar A3 u 8D, guiar el llenado y conservar el expediente. No hace seguimiento en segundo plano ni requiere conectores.
+Este agente te ayuda a decidir entre A3 y 8D, llenar el formato una sección a la vez y retomar tu expediente en otro chat. No trabaja en segundo plano. Si es tu primera vez, empieza por el caso ficticio.
 
-## Para alumnos y lectores de Ernesto MC Flores
+## 1. Descárgalo y ábrelo en Windows
 
-Puedes practicar con el caso ficticio o aplicar el agente a casos reales dentro de tu empresa, **siempre con autorización expresa de la empresa** y usando únicamente datos y herramientas de IA aprobados. Consulta el [permiso de uso interno](PERMISO-USO-INTERNO.md).
+1. Descarga [solo el ZIP v0.3.0](https://github.com/abcmexico/Agentes/raw/refs/heads/main/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.3.0.zip). No uses el botón de descargar todo el repositorio.
+2. En el Explorador de archivos, haz clic derecho sobre el ZIP y elige **Extraer todo**. Guárdalo en una carpeta privada en la que puedas escribir.
+3. Abre **Codex en Windows** y selecciona la carpeta extraída **que contiene `AGENTS.md`**. Si ves otra carpeta con el mismo nombre por dentro, abre esa. No necesitas instalar un MCP, Git ni ejecutar scripts. Si todavía no tienes Codex, consulta [cómo obtener Codex](https://openai.com/codex/).
 
-## Plantillas listas para copiar
-- [A3 editable](plantillas/Plantilla-A3.md)
-- [8D editable](plantillas/Plantilla-8D.md)
-- [Matriz de evidencias](plantillas/Matriz-de-Evidencias.md)
-- [Ficha del expediente](plantillas/Ficha-de-Caso.md)
+## 2. Haz tu primera prueba con un caso ficticio
 
-## Instalación en Windows
-Consulta la [guía paso a paso](GUIA-DE-INSTALACION-Y-USO.md).
+**Escenario.** Aparecen rebabas en 8 de 80 piezas inspeccionadas. El almacén confirma que las 100 piezas del lote están retenidas y no hubo movimientos. No se exige 8D. Tu objetivo es decidir cómo investigar, no adivinar la causa.
 
-## Prueba rápida
-Descomprime el ZIP y abre la carpeta raíz en Codex. Trabaja siempre sobre la misma carpeta si quieres conservar el histórico entre sesiones.
+Pega esto en el chat de la carpeta que abriste:
 
-1. **Nuevo:** «Lee AGENTS.md. Quiero abrir un caso nuevo. Usa como evidencia ficticia la primera fase de ejemplos/Caso-de-Practica.md». El asistente pregunta el nombre, pide permiso de guardar si no está dado y devuelve el ID y los archivos guardados.
-2. **Retomar:** en otro chat abierto en esa misma carpeta: «Lee AGENTS.md y retoma [ID]. Dime dónde nos quedamos y cuál es la decisión pendiente».
-3. **Consultar:** «Lee AGENTS.md. Lista los 8D abiertos de Calidad y muéstrame sus próximos pasos, con enlaces a los expedientes». Para probar antes de crear casos, lee [el ejemplo de histórico ficticio](ejemplos/Historico-Ficticio.md), que no cuenta como registro real.
+> Lee AGENTS.md. Es mi primera vez. Quiero practicar con el caso ficticio de rebabas, solo con la primera fase de ejemplos/Caso-de-Practica.md. Hazme una pregunta a la vez, da una pista si no sé y espera mi respuesta. No guardes ni llenes un formato hasta que te lo pida.
 
-## Qué vive en cada carpeta
-- `contexto/`: criterios y fuentes.
-- `skills/`: procedimiento reutilizable.
-- `plantillas/`: formatos maestros editables al copiarlos; no se llenan sobre los maestros.
-- `proyectos/registro/`: [índice](proyectos/registro/INDICE.md) y expediente por caso. El historial refleja solo lo registrado en esta copia.
-- `memoria/`: criterios transversales aprobados; no contiene expedientes.
-- `pruebas/`: casos de aceptación manual.
+| Paso | Cómo te acompaña el agente | Qué puedes decir |
+| --- | --- | --- |
+| Elegir la ruta | Te pregunta si el lote está localizado o si pudo llegar al cliente. Distingue hechos de dudas. | «El ejemplo confirma que las 100 piezas están retenidas. No se exige 8D». |
+| Empezar el formato | Recomienda A3 por el alcance conciliado y espera tu confirmación. Luego te guía solo por la primera sección. | «Confirmo A3 para esta práctica. Ayúdame a describir el problema sin inventar una causa». |
+| Guardar y retomar | Te pide un nombre si falta. Si autorizas guardar, devuelve el ID y la ruta de la ficha tras verificar que existen. | «Guarda la práctica como Rebaba X-17. Dime cuál es el siguiente paso». |
 
-Usa una copia privada por cliente o ámbito autorizado. No subas el registro a un repositorio público. El registro no es una base de datos compartida: esta versión es para un editor a la vez. La reproducibilidad depende de mantener la carpeta y dar a la plataforma acceso de lectura y escritura. Si no puede escribir, el asistente devuelve un borrador sin afirmar que lo guardó.
+**Comprueba que funcionó:** abre otro chat en **la misma carpeta** y di: «Lee AGENTS.md. Retoma [pega el ID real]. Dime qué registramos, qué falta confirmar y qué sigue. No cambies nada». Debe recuperar el caso sin que repitas la historia. Si no da un ID, comprueba que le autorizaste guardar y que la carpeta admite escritura. También puedes verificar el expediente en `proyectos/registro/`.
 
-Estructura y enlaces verificados. Prueba conversacional en Codex de Windows pendiente.
+**Para practicar el 8D:** inicia un caso distinto usando **solo la segunda fase** del mismo archivo. Hay 80 piezas retenidas y un embarque de 20 sin identificación legible. Debe recomendar escalar para evaluar la contención y proponer 8D, sin afirmar que esas 20 piezas pertenecen al lote o que ya llegó producto defectuoso al cliente.
+
+## 3. Pasa a un caso real solo con permiso de tu empresa
+
+Si eres alumno o lector de Ernesto MC Flores, podrás usarlo en el trabajo interno **solo con autorización expresa de tu empresa** para el agente, la herramienta de IA y los datos. Usa una copia privada por cliente o ámbito. No pegues ni subas datos reales sin ese permiso. Consulta el [permiso de uso interno](PERMISO-USO-INTERNO.md).
+
+Cuando tengas autorización, empieza sin adjuntar archivos:
+
+> Lee AGENTS.md. Tengo un caso real de empresa. Antes de compartir datos, confirma conmigo el alcance del permiso. Guíame con una pregunta a la vez para elegir entre A3 y 8D. Si no tengo un dato, dime qué evidencia autorizada podría buscar.
+
+El agente guía el formato y registra evidencia. **El responsable humano decide** sobre contención, liberación y cierre. Si hay posible exposición, escala al responsable de inmediato; no esperes al formato.
+
+## Recursos
+
+- [Guía ampliada: guardar, consultar y resolver problemas de instalación](GUIA-DE-INSTALACION-Y-USO.md).
+- [Caso ficticio de rebabas](ejemplos/Caso-de-Practica.md).
+- [Plantilla A3](plantillas/Plantilla-A3.md) · [Plantilla 8D](plantillas/Plantilla-8D.md) · [Matriz de evidencias](plantillas/Matriz-de-Evidencias.md).
+- [Pruebas de aceptación](pruebas/aceptacion.md).
+
+## Historial de versiones
+
+- **v0.3.0 · 2026-12-05:** instalación y primera práctica en el README; acompañamiento de una pregunta por turno, con pistas y ruta para casos reales autorizados.
+- **v0.2:** plantillas A3/8D, registro y recuperación de expedientes, y permiso para uso interno autorizado.
+
+La prueba de mesa no sustituye la validación interactiva en Codex para Windows. Conserva registros privados, con un editor a la vez.
 
 ## Licencia y responsabilidad
 
