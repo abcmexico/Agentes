@@ -1,6 +1,6 @@
 # Agentes
 
-Repositorio privado de Ernesto MC Flores (ABCMéxico). Cada agente nuevo tendrá una carpeta propia en la raíz. No se han movido agentes de otros repositorios.
+Repositorio de Ernesto MC Flores (ABCMéxico). Cada agente nuevo tendrá una carpeta propia en la raíz. No se han movido agentes de otros repositorios.
 
 ## Estructura de referencia
 
@@ -13,4 +13,4 @@ Repositorio privado de Ernesto MC Flores (ABCMéxico). Cada agente nuevo tendrá
 - `pruebas/`: criterios de aceptación.
 - `LICENSE.md`: licencia y aviso sin garantías del agente.
 
-Para los materiales originales de Ernesto, usar **CC BY-NC 4.0**, atribución y limitación de responsabilidad conforme a la ley. Las licencias de terceros y los derechos sobre datos o entregables de clientes no cambian. Guarda expedientes reales y credenciales fuera del repositorio. Una entrega pública, si se aprueba, se prepara por separado.
+Para los materiales originales de Ernesto, usar **CC BY-NC 4.0**, atribución y limitación de responsabilidad conforme a la ley. Las licencias de terceros y los derechos sobre datos o entregables de clientes no cambian. Guarda expedientes reales y credenciales fuera del repositorio. Incluye únicamente materiales destinados a publicación. Las versiones privadas, datos de clientes y archivos de trabajo se mantienen por separado.
