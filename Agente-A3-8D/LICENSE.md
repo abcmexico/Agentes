@@ -8,6 +8,10 @@ Puedes compartir y adaptar el material cubierto para fines no comerciales, con a
 
 No se otorgan derechos sobre contenidos ajenos, marcas, dependencias ni otros componentes de terceros. Cada uno conserva sus propios términos.
 
+## Permiso adicional para alumnos y lectores
+
+Este agente también tiene un [permiso separado de uso interno en la empresa](PERMISO-USO-INTERNO.md), sujeto a autorización expresa de la organización. Este permiso no modifica CC BY-NC 4.0 ni los términos de terceros.
+
 ## Sin garantías y limitación de responsabilidad
 
 El material se entrega **tal cual**, sin garantías expresas o implícitas, incluidas las de exactitud, funcionamiento, disponibilidad o idoneidad para un fin determinado, en la medida permitida por la ley. Conforme a la sección 5 de la licencia, y en esa misma medida, el licenciante no será responsable de daños, pérdidas o costos derivados de usar el material o de no poder usarlo. Nada de este aviso excluye derechos o responsabilidades que la ley no permita excluir. Antes de aplicar resultados a una operación, verifica datos, supuestos y salidas; la revisión y la decisión corresponden a la persona usuaria.

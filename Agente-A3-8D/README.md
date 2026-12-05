@@ -3,6 +3,10 @@ Piloto 0.2 · Ernesto MC Flores
 
 Asistente de proyecto, a demanda. Usa una skill para recomendar A3 u 8D, guiar el llenado y conservar el expediente. No hace seguimiento en segundo plano ni requiere conectores.
 
+## Para alumnos y lectores de Ernesto MC Flores
+
+Puedes practicar con el caso ficticio o aplicar el agente a casos reales dentro de tu empresa, **siempre con autorización expresa de la empresa** y usando únicamente datos y herramientas de IA aprobados. Consulta el [permiso de uso interno](PERMISO-USO-INTERNO.md).
+
 ## Plantillas listas para copiar
 - [A3 editable](plantillas/Plantilla-A3.md)
 - [8D editable](plantillas/Plantilla-8D.md)

@@ -1,8 +1,12 @@
 # Instalar y usar el agente A3/8D en Windows
 Ernesto MC Flores · piloto 0.2
 
+## Antes de usarlo en una empresa
+
+Si eres alumno o lector de Ernesto MC Flores, puedes aplicar este agente al trabajo interno **solo con autorización expresa de tu empresa**. Antes de cargar casos reales, valida qué herramienta de IA y qué datos autorizó. Si no cuentas con permiso, usa los ejercicios ficticios. Lee el [permiso de uso interno](PERMISO-USO-INTERNO.md).
+
 ## 1. Descargar e instalar
-1. Descarga solo [el ZIP del agente](https://github.com/abcmexico/propuestas-de-capacitacion/raw/refs/heads/main/Mejora%20Continua%20-%20Lean%20%7C%206%20Sigma%20%7C%20KAIZEN%20%7C%20TPM/Soluci%C3%B3n%20de%20Problemas/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.2.zip) desde esta carpeta de GitHub. En la pantalla del archivo, usa el botón de descarga. No descargues el repositorio completo para este piloto: una carpeta superior usa el carácter `|`, que Windows no admite en los nombres de carpeta.
+1. Descarga solo [el ZIP del agente](https://github.com/abcmexico/Agentes/raw/refs/heads/main/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.2.zip) desde esta carpeta de GitHub. En la pantalla del archivo, usa el botón de descarga. No descargues el repositorio completo para este piloto: una carpeta superior usa el carácter `|`, que Windows no admite en los nombres de carpeta.
 2. En el Explorador de archivos, clic derecho sobre el ZIP → **Extraer todo**. Guárdalo en una ubicación privada con permiso de escritura. Abre la carpeta extraída `Solucion-de-Problemas-con-Evidencia`. Ahí deben verse `AGENTS.md`, `README.md`, `plantillas` y `proyectos`. No abras el ZIP sin extraer ni solo la carpeta de plantillas.
 3. En Codex instalado en Windows, abre esa carpeta como proyecto local. Usa el asistente donde tu cuenta admite lectura y escritura en el proyecto. No necesitas instalar un MCP, paquetes, Git ni ejecutar scripts adicionales. Este paquete es Markdown: se invoca leyendo el manual, no depende de que aparezca en un selector de skills. [Guía oficial de skills de OpenAI](https://learn.chatgpt.com/docs/build-skills).
 
