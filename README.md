@@ -18,3 +18,4 @@ Para los materiales originales de Ernesto, usar **CC BY-NC 4.0**, atribución y 
 ## Agentes disponibles
 
 - [Agente creador de Agentes](Agente-Creador-de-Agentes/README.md): entrevista, diseña y genera paquetes de agentes reutilizables. Se incluye una copia completa del [proyecto original](https://github.com/abcmexico/agente-creador-de-agentes/tree/6fc6294c1f9ce05865e4c51b1e3ac6136e671be4). El repositorio original conserva sus descargas e instaladores.
+- [Solución de Problemas con Evidencia: ¿A3 o 8D?](Agente-A3-8D/README.md): guía para elegir una ruta, usar plantillas y retomar un caso. Incluye ZIP, guía de instalación y licencia.

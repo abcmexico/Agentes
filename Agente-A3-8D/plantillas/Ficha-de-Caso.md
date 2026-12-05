@@ -1,0 +1,16 @@
+# Ficha del caso
+- ID:
+- Nombre:
+- Área:
+- Responsable:
+- Fecha de apertura:
+- Fecha de última actualización:
+- Ruta: Por decidir / A3 / 8D
+- Estado: Abierto / En revisión / Cerrado
+- Alcance verificado y referencia:
+- Requisito de cliente o sitio, si aplica:
+- Decisión vigente y motivo:
+- Último borrador y revisión:
+- Próximo paso:
+- Responsable y fecha del próximo paso:
+- Aprobación de cierre y evidencia de eficacia, si existen:
