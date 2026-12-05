@@ -14,3 +14,7 @@ Repositorio de Ernesto MC Flores (ABCMéxico). Cada agente nuevo tendrá una car
 - `LICENSE.md`: licencia y aviso sin garantías del agente.
 
 Para los materiales originales de Ernesto, usar **CC BY-NC 4.0**, atribución y limitación de responsabilidad conforme a la ley. Las licencias de terceros y los derechos sobre datos o entregables de clientes no cambian. Guarda expedientes reales y credenciales fuera del repositorio. Incluye únicamente materiales destinados a publicación. Las versiones privadas, datos de clientes y archivos de trabajo se mantienen por separado.
+
+## Agentes disponibles
+
+- [Agente creador de Agentes](Agente-Creador-de-Agentes/README.md): entrevista, diseña y genera paquetes de agentes reutilizables. Se incluye una copia completa del [proyecto original](https://github.com/abcmexico/agente-creador-de-agentes/tree/6fc6294c1f9ce05865e4c51b1e3ac6136e671be4). El repositorio original conserva sus descargas e instaladores.
