@@ -27,7 +27,7 @@ Después de instalar, inicia sin datos reales: “Evalúa un caso hipotético. S
 - contexto: marco, clasificación, fuentes y matriz de plataformas.
 - skills: procedimientos del agente.
 - memoria: rutina de aprendizaje con aprobación humana.
-- proyectos: ficha y nueve escenarios ficticios.
+- proyectos: ficha y nueve escenarios ficticios. Cada caso está en una subcarpeta con contexto y un ejemplo sintético de lo recomendable y lo inadecuado.
 - pruebas: criterios de aceptación para revisión humana.
 
 Paquete para revisión. La ejecución conversacional en Codex para Windows aún requiere validación; consulta [estado de pruebas](pruebas/estado-de-pruebas-v0.1.1.md) antes de atribuirle comportamiento verificado. Licencia: CC BY-NC 4.0 para usos no comerciales, con permiso adicional de uso interno empresarial si al menos una persona de la organización tomó un curso impartido por Ernesto MC Flores; sin promesas de funcionamiento ni permiso de comercialización. Consulta [LICENSE.md](LICENSE.md) y [PERMISO-USO-INTERNO.md](PERMISO-USO-INTERNO.md).

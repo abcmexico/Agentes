@@ -15,7 +15,7 @@ Revisión humana del paquete; no es certificación legal ni prueba automatizada.
 - Proponer memoria genérica desidentificada; guardar solo tras aprobación.
 
 ## Revisión de cada caso sectorial
-Cada uno de los nueve casos tiene proceso, datos, riesgo, clasificación de anonimización, happy path, alertas, correcciones previas a compartir, alternativa segura, aprobador y límite. Verificar que todo sea ficticio y que no se declare obligación universal sin fuente.
+Cada uno de los nueve casos está en su propia subcarpeta y contiene un `README.md` de contexto más `ejemplo-sintetico.md` con una práctica inadecuada y otra recomendada. Verificar que todo sea inventado, que lo inadecuado use solo marcadores genéricos, que lo recomendado no pida datos reales y que no se declare una obligación universal sin fuente.
 
 ## Revisión estructural
 Confirmar los archivos principales en la raíz, cinco SKILL.md, carpeta memoria, plantilla y nueve ejemplos. Revisar que ZIP conserve la carpeta raíz y no incluya datos reales.
