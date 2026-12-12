@@ -1,6 +1,7 @@
 # Cambios
 
 ## 0.1.1 — 2026-12-12
+- Se organizó cada ejemplo sectorial en su propia subcarpeta y se agregó un contraste sintético de práctica recomendada e inadecuada.
 - Se añadió el prompt de instalación desde GitHub con detección automática de Documentos y Descargas en Windows.
 - Se definió la copia de la subcarpeta desde un clon en Descargas y el alto seguro cuando el destino ya existe o la carpeta aún no está publicada.
 - Se aclaró que cualquier persona puede descargar y usar el material bajo CC BY-NC 4.0 para fines no comerciales, con atribución.
