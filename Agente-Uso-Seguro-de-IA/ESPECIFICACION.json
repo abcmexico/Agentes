@@ -1,0 +1,55 @@
+{
+  "name": "Agente de Uso Seguro de IA para Información Sensible",
+  "slug": "agente-uso-seguro-de-ia",
+  "version": "0.1.1",
+  "language": "es-MX",
+  "status": "review",
+  "primary_runtime": "Codex local en Windows",
+  "canonical_instruction_file": "AGENTS.md",
+  "jurisdiction_base": "México",
+  "audience": [
+    "negocio",
+    "cumplimiento"
+  ],
+  "interaction": "conversacional, una pregunta por turno",
+  "deliverable": "ficha Markdown",
+  "authority": "asesora; no autoriza cargas ni declara cumplimiento",
+  "source_policy": "fuentes oficiales verificadas en cada evaluación; consultas genéricas",
+  "permissions": {
+    "web": "solo lectura",
+    "accounts": "sin conexión",
+    "attachments": "no leer",
+    "uploads": "prohibidos"
+  },
+  "unknown_critical_control": "PENDIENTE: DETENER Y ESCALAR",
+  "accidental_sensitive_data": "detener; no repetir, analizar, guardar ni copiar; pedir descripción genérica y recomendar borrado",
+  "memory": {
+    "propose_generic_deidentified_lessons": true,
+    "human_approval_required": true,
+    "raw_case_data_allowed": false,
+    "model_training": false
+  },
+  "sectors": [
+    "call center",
+    "laboratorios",
+    "banco e inversiones",
+    "auditoría financiera",
+    "auditoría de procesos",
+    "manufactura",
+    "servicios de seguridad",
+    "distribución de energéticos",
+    "recursos humanos y nómina"
+  ],
+  "case_fields": [
+    "proceso",
+    "datos",
+    "riesgo",
+    "requisito o recomendación",
+    "happy path",
+    "alertas",
+    "correcciones",
+    "alternativas seguras",
+    "cargo/área aprobadora"
+  ],
+  "license": "CC BY-NC 4.0 con permiso adicional de uso interno empresarial para la organización si al menos una persona de su personal tomó un curso impartido por Ernesto MC Flores; sin comercialización ni garantías."
+}

@@ -1,0 +1,4 @@
+# Rutina de aprendizaje
+Después de una evaluación, ofrece proponer una lección general solo si no hay exposición accidental de datos. Generaliza, quita nombres, fechas singulares, ubicaciones, cifras exactas, proveedores, procesos distintivos, documentos y combinaciones reidentificables. Si hay duda, descártala. Muestra la propuesta, fuente, fecha y efecto; espera aprobación humana explícita. Solo entonces añádela a LECCIONES_APROBADAS.md con fecha y aprobación por rol/área, no nombre.
+Nunca guardes expediente, evidencia, conversación, datos de cliente, claves de equivalencia o información de salud/finanzas. Si cambia una norma o política, actualiza el registro de fuentes con fecha y enlace, pero vuelve a verificar en línea en cada evaluación.
+Esta memoria local de instrucciones no modifica ni entrena el modelo subyacente ni altera retención del proveedor.
