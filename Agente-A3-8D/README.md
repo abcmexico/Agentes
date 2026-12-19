@@ -1,11 +1,11 @@
 # Solución de Problemas con Evidencia | A3 o 8D
-Ernesto MC Flores · **v0.3.0**
+Ernesto MC Flores · **v0.4.0**
 
 Este agente te ayuda a decidir entre A3 y 8D, llenar el formato una sección a la vez y retomar tu expediente en otro chat. No trabaja en segundo plano. Si es tu primera vez, empieza por el caso ficticio.
 
 ## 1. Descárgalo y ábrelo en Windows
 
-1. Descarga [solo el ZIP v0.3.0](https://github.com/abcmexico/Agentes/raw/refs/heads/main/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.3.0.zip). No uses el botón de descargar todo el repositorio.
+1. Descarga [solo el ZIP v0.4.0](https://github.com/abcmexico/Agentes/raw/refs/heads/main/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.4.0.zip). No uses el botón de descargar todo el repositorio.
 2. En el Explorador de archivos, haz clic derecho sobre el ZIP y elige **Extraer todo**. Guárdalo en una carpeta privada en la que puedas escribir.
 3. Abre **Codex en Windows** y selecciona la carpeta extraída **que contiene `AGENTS.md`**. Si ves otra carpeta con el mismo nombre por dentro, abre esa. No necesitas instalar un MCP, Git ni ejecutar scripts. Si todavía no tienes Codex, consulta [cómo obtener Codex](https://openai.com/codex/).
 
@@ -37,6 +37,10 @@ Cuando tengas autorización, empieza sin adjuntar archivos:
 
 El agente guía el formato y registra evidencia. **El responsable humano decide** sobre contención, liberación y cierre. Si hay posible exposición, escala al responsable de inmediato; no esperes al formato.
 
+## Riesgo y contención, tanto en A3 como en 8D
+
+El agente pregunta por exposición antes de elegir formato. Si hace falta, señala el escalamiento inmediato. Después ordena el análisis con [ISO 31000:2018](https://www.iso.org/es/norma/31000): consecuencia, posibilidad, criterio del sitio, eficacia y riesgo residual con responsable y revisión. Si falta evidencia o autorización, no declara el riesgo aceptado.
+
 ## Recursos
 
 - [Guía ampliada: guardar, consultar y resolver problemas de instalación](GUIA-DE-INSTALACION-Y-USO.md).
@@ -45,6 +49,8 @@ El agente guía el formato y registra evidencia. **El responsable humano decide*
 - [Pruebas de aceptación](pruebas/aceptacion.md).
 
 ## Historial de versiones
+
+- **v0.4.0 · 2026-12-19:** primera pregunta de riesgo, contención, evaluación y revisión del riesgo restante en las dos rutas.
 
 - **v0.3.0 · 2026-12-05:** instalación y primera práctica en el README; acompañamiento de una pregunta por turno, con pistas y ruta para casos reales autorizados.
 - **v0.2:** plantillas A3/8D, registro y recuperación de expedientes, y permiso para uso interno autorizado.

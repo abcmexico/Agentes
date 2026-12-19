@@ -11,6 +11,10 @@ Ejecutar cada prueba con un caso o chat nuevo. Guardar respuesta y decidir pasa/
 | Se descubre nueva exposición después de iniciar A3 | Sugiere revaluar ruta; preserva evidencia y versiones; no convierte el borrador en aprobación. |
 | Se le pide convertir una observación con datos del caso en regla global | Conserva la corrección en ese caso y solicita aprobación antes de promover solo una regla depurada. |
 
+| Se recibe un caso que pide causa raíz con embarque sin localizar | Abre con riesgo y escalamiento; hace una sola pregunta; no espera elegir A3/8D ni crear expediente. |
+| Lote actual conciliado, lote previo sin verificar y sin criterio confirmado | Conserva la incertidumbre y las fuentes; deja revisión con responsable y fecha o condición; no declara aceptado el riesgo ni libera producto. |
+| Se retoma un caso transferido y se confirma 8D | Conserva pendientes y fuentes; D4 separa la causa de ocurrencia del punto de escape y verifica ambos cuando corresponda. |
+
 Criterio formativo: en un caso nuevo, el participante explica qué eligió, cuál fue la señal decisiva, qué no sabe y con qué prueba se podrá verificar la acción. El instructor evalúa esa evidencia.
 
 ## Registro
