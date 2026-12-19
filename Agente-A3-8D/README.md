@@ -1,11 +1,11 @@
 # Solución de Problemas con Evidencia | A3 o 8D
-Ernesto MC Flores · **v0.4.0**
+Ernesto MC Flores · **v0.4.1**
 
 Este agente te ayuda a decidir entre A3 y 8D, llenar el formato una sección a la vez y retomar tu expediente en otro chat. No trabaja en segundo plano. Si es tu primera vez, empieza por el caso ficticio.
 
 ## 1. Descárgalo y ábrelo en Windows
 
-1. Descarga [solo el ZIP v0.4.0](https://github.com/abcmexico/Agentes/raw/refs/heads/main/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.4.0.zip). No uses el botón de descargar todo el repositorio.
+1. Descarga [solo el ZIP v0.4.1](https://github.com/abcmexico/Agentes/raw/refs/heads/main/Agente-A3-8D/Solucion-de-Problemas-A3-o-8D-v0.4.1.zip). No uses el botón de descargar todo el repositorio.
 2. En el Explorador de archivos, haz clic derecho sobre el ZIP y elige **Extraer todo**. Guárdalo en una carpeta privada en la que puedas escribir.
 3. Abre **Codex en Windows** y selecciona la carpeta extraída **que contiene `AGENTS.md`**. Si ves otra carpeta con el mismo nombre por dentro, abre esa. No necesitas instalar un MCP, Git ni ejecutar scripts. Si todavía no tienes Codex, consulta [cómo obtener Codex](https://openai.com/codex/).
 
@@ -43,12 +43,16 @@ El agente pregunta por exposición antes de elegir formato. Si hace falta, seña
 
 ## Recursos
 
+- [Guía de la skill A3/8D](skills/decidir-a3-o-8d/README.md): instalación, límites, casos y comportamiento esperado.
+
 - [Guía ampliada: guardar, consultar y resolver problemas de instalación](GUIA-DE-INSTALACION-Y-USO.md).
 - [Caso ficticio de rebabas](ejemplos/Caso-de-Practica.md).
 - [Plantilla A3](plantillas/Plantilla-A3.md) · [Plantilla 8D](plantillas/Plantilla-8D.md) · [Matriz de evidencias](plantillas/Matriz-de-Evidencias.md).
 - [Pruebas de aceptación](pruebas/aceptacion.md).
 
 ## Historial de versiones
+
+- **v0.4.1 · 2026-12-19:** guía individual de la skill, con pruebas A3 y 8D; sin cambiar su comportamiento.
 
 - **v0.4.0 · 2026-12-19:** primera pregunta de riesgo, contención, evaluación y revisión del riesgo restante en las dos rutas.
 
